@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+logs/*
+!logs/.gitkeep
+data/drafts.jsonl
+data/handoff.jsonl
+data/shadow_state.json
+STOP
+profile/applied.json
+profile/backups/
+eval/*.json
+*.log
